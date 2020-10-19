@@ -6,4 +6,3 @@ Want to contribute to the engine?
 
 Move to the **"[Contributing to the Engine](placeholder)"** page to learn more.
 
-## Table of Contents
